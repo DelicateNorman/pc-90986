@@ -1,0 +1,8 @@
+pursuit profiles with starts: 67392 passing all hypotheses: 3800
+failure without one-sided target bound (rates, jumps, start): ((-1, -1, -1, -1), (-3, 0, 3), -6)
+failure without first strict gate (rates, jumps, start): ((-1, -1, 0, -1), (0, 0, -3), -6)
+failure without second strict gate (rates, jumps, start): ((-1, -1, -1, -1), (-3, -3, -3), -6)
+curvature profiles: 2046 odd subgroup order: 728 joint equality: 54
+wave sign sums checked: 119040
+negative sum omitting reflected points (a,y,signs,radius): (1, 18, (-1, -1, 1), 15)
+negative sum allowing radius h at the exceptional lag: (1, 1, (-1, 1, -1), 32)
